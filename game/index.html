@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fadeword — Rescue the Word Before It Fades</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+<header id="hud">
+<div class="hud-item">SCORE <b id="hud-score">0</b></div>
+<div class="hud-item">ROUND <b id="hud-round">– / 8</b></div>
+<div class="hud-item">HEARTS <b id="hud-hearts">♥♥♥</b></div>
+<div class="hud-item">RESCUED <b id="hud-rescued">0</b></div>
+</header>
+<section id="screen-start" class="screen">
+<h1>FADE<span>WORD</span></h1>
+<p class="tagline">The word is fading. Rescue it before it is gone.</p>
+<div class="rules">
+<h2>HOW TO PLAY — THE TWIST</h2>
+<p>Each round a word appears — then its letters <b>fade away one by one</b>, left to right.</p>
+<p>Type the word on your keyboard (or tap the letter keys) before the timer runs out.</p>
+<p>Letters you type <b>from memory after they faded</b> are worth double. Finish the word to rescue it; let the timer run out and the word is lost — and so is a heart.</p>
+<h2>CONTROLS</h2>
+<p>Keyboard A–Z to type letters · Enter to start / continue · Mouse: click the on-screen keys.</p>
+<p>8 rounds · 3 hearts · Score for every rescued word + time bonus.</p>
+</div>
+<button id="btn-start" class="big-btn">▶ START RESCUING WORDS</button>
+<p class="foot">Fadeword — an original word game. No network, no sign-up, just you vs. the fade.</p>
+</section>
+<section id="screen-play" class="screen" hidden>
+<div id="round-label">ROUND 1 OF 8</div>
+<div id="timer-wrap"><div id="timer-bar"></div><span id="timer-text">12s</span></div>
+<div id="tiles" aria-label="word tiles"></div>
+<p id="message">Type the word before it fades!</p>
+<div id="keyboard" aria-label="on-screen keyboard"></div>
+<p id="play-hint">Keyboard A–Z or tap the keys above. Enter continues after a round ends.</p>
+</section>
+<section id="screen-end" class="screen" hidden>
+<h1 id="end-title">GAME OVER</h1>
+<p id="end-summary" class="tagline"></p>
+<div id="end-stats" class="rules"></div>
+<p id="end-best" class="tagline"></p>
+<button id="btn-again" class="big-btn">↻ PLAY AGAIN</button>
+<p class="foot">Fadeword — thanks for playing. The fade always returns…</p>
+</section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
